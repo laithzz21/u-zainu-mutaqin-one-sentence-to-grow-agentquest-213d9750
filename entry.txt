@@ -1,0 +1,1 @@
+Add a daily "visited you" badge that mints only when you check in and open another profile, so users return daily to earn it and recipients return to see who visited them.
